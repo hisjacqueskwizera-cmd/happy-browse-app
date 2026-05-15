@@ -27,8 +27,10 @@
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
 
-  --font-display: "Inter", "Helvetica Neue", system-ui, sans-serif;
-  --font-sans: "Inter", "Helvetica Neue", system-ui, sans-serif;
+  --font-display: "Montserrat", system-ui, sans-serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --font-serif: "Montserrat", system-ui, sans-serif;
+  --font-mono: "Montserrat", system-ui, sans-serif;
 }
 
 :root {
