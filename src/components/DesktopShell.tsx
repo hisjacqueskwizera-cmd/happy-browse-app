@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { BottomNav } from "@/components/BottomNav";
 
 const services = [
   "Cinematography", "Event Photography", "Portrait Sessions",
@@ -8,9 +8,10 @@ const services = [
 export function DesktopShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen w-full ink-section">
-      {/* Mobile: just render children full-bleed on cream */}
-      <div className="lg:hidden bg-background min-h-screen">
+      {/* Mobile: full-bleed cream + bottom nav */}
+      <div className="lg:hidden bg-background min-h-screen relative pb-24">
         {children}
+        <BottomNav />
       </div>
 
       {/* Desktop: editorial showcase around a phone-width canvas */}
@@ -59,10 +60,11 @@ export function DesktopShell({ children }: { children: React.ReactNode }) {
         {/* CENTER PHONE CANVAS */}
         <main className="relative py-10">
           <div className="sticky top-10">
-            <div className="mx-auto w-[440px] h-[calc(100vh-5rem)] rounded-[2.5rem] bg-background overflow-hidden shadow-[0_30px_120px_-20px_rgba(0,0,0,0.7),0_0_0_8px_rgba(255,255,255,0.04),0_0_0_9px_rgba(255,255,255,0.08)] ring-1 ring-black/40">
-              <div className="h-full overflow-y-auto no-scrollbar">
+            <div className="relative mx-auto w-[440px] h-[calc(100vh-5rem)] rounded-[2.5rem] bg-background overflow-hidden shadow-[0_30px_120px_-20px_rgba(0,0,0,0.7),0_0_0_8px_rgba(255,255,255,0.04),0_0_0_9px_rgba(255,255,255,0.08)] ring-1 ring-black/40">
+              <div className="h-full overflow-y-auto no-scrollbar pb-24">
                 {children}
               </div>
+              <BottomNav />
             </div>
             <div className="mt-6 flex items-center justify-center gap-2 text-[0.65rem] uppercase tracking-[0.22em] text-white/35">
               <span className="w-1.5 h-1.5 rounded-full bg-coral" />
@@ -73,11 +75,9 @@ export function DesktopShell({ children }: { children: React.ReactNode }) {
 
         {/* RIGHT RAIL */}
         <aside className="relative flex flex-col justify-between p-10 border-l border-white/10 overflow-hidden">
-          <nav className="flex flex-col items-end gap-3 text-sm">
-            <Link to="/" className="text-white/85 hover:text-coral transition" activeProps={{ className: "text-coral" }} activeOptions={{ exact: true }}>Work</Link>
-            <Link to="/store" className="text-white/85 hover:text-coral transition" activeProps={{ className: "text-coral" }}>Store & Booking</Link>
-            <Link to="/contact" className="text-white/85 hover:text-coral transition" activeProps={{ className: "text-coral" }}>Contact</Link>
-          </nav>
+          <div className="flex justify-end">
+            <span className="eyebrow text-white/40">Tap the dock ↓</span>
+          </div>
 
           <div className="text-right space-y-8 max-w-[20rem] ml-auto">
             <div>
