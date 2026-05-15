@@ -10,7 +10,7 @@ export function DesktopShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen w-full ink-section">
       {/* Mobile: full-bleed cream + header + bottom nav */}
-      <div className="lg:hidden bg-background min-h-screen relative pb-24">
+      <div className="lg:hidden bg-background text-foreground min-h-screen relative pb-24">
         <SiteHeader />
         {children}
         <BottomNav />
