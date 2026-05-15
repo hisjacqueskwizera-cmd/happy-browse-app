@@ -9,7 +9,7 @@ const items = [
 
 export function BottomNav() {
   return (
-    <nav className="absolute bottom-3 left-3 right-3 z-30">
+    <nav className="fixed lg:absolute bottom-3 left-3 right-3 z-40 lg:z-30">
       <ul className="flex items-stretch justify-between gap-1.5 rounded-full bg-foreground/95 backdrop-blur-md p-1.5 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.45)] ring-1 ring-black/10">
         {items.map(({ to, label, Icon, exact }) => (
           <li key={to} className="flex-1">
