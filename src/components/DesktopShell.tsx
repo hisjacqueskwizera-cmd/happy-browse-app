@@ -1,4 +1,5 @@
 import { BottomNav } from "@/components/BottomNav";
+import { SiteHeader } from "@/components/SiteHeader";
 
 const services = [
   "Cinematography", "Event Photography", "Portrait Sessions",
@@ -8,8 +9,9 @@ const services = [
 export function DesktopShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen w-full ink-section">
-      {/* Mobile: full-bleed cream + bottom nav */}
+      {/* Mobile: full-bleed cream + header + bottom nav */}
       <div className="lg:hidden bg-background min-h-screen relative pb-24">
+        <SiteHeader />
         {children}
         <BottomNav />
       </div>
@@ -62,6 +64,7 @@ export function DesktopShell({ children }: { children: React.ReactNode }) {
           <div className="sticky top-10">
             <div className="relative mx-auto w-[440px] h-[calc(100vh-5rem)] rounded-[2.5rem] bg-background overflow-hidden shadow-[0_30px_120px_-20px_rgba(0,0,0,0.7),0_0_0_8px_rgba(255,255,255,0.04),0_0_0_9px_rgba(255,255,255,0.08)] ring-1 ring-black/40">
               <div className="h-full overflow-y-auto no-scrollbar pb-24">
+                <SiteHeader />
                 {children}
               </div>
               <BottomNav />
