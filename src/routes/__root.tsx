@@ -76,11 +76,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Murika Entertainment — Cinematic studio in Kigali" },
       { name: "description", content: "A small studio in Rwanda shaping cinematic portraits, films and editorial work." },
       { name: "author", content: "Murika Entertainment" },
-      { property: "og:title", content: "Murika Entertainment" },
-      { property: "og:description", content: "Cinematic portraits, films and editorial work." },
+      { property: "og:title", content: "Murika Entertainment — Cinematic studio in Kigali" },
+      { property: "og:description", content: "A small studio in Rwanda shaping cinematic portraits, films and editorial work." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Murika Entertainment — Cinematic studio in Kigali" },
+      { name: "twitter:description", content: "A small studio in Rwanda shaping cinematic portraits, films and editorial work." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/7508c56e-712b-4960-96f6-7931ab1b1ccb/id-preview-eaac71fa--3cf9a0e1-0022-4a9c-860b-70a4d4ec6515.lovable.app-1778832954929.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/7508c56e-712b-4960-96f6-7931ab1b1ccb/id-preview-eaac71fa--3cf9a0e1-0022-4a9c-860b-70a4d4ec6515.lovable.app-1778832954929.png" },
     ],
     links: [
       {
