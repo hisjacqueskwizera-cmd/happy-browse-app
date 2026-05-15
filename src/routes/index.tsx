@@ -1,7 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
-import { MobileNav } from "@/components/MobileNav";
 import { Footer } from "@/components/Footer";
 
 export const Route = createFileRoute("/")({
@@ -43,7 +42,6 @@ function Index() {
 
   return (
     <div>
-      <MobileNav />
 
       {/* Hero */}
       <section className="relative ink-section overflow-hidden">
