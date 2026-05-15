@@ -1,6 +1,7 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 
 @custom-variant dark (&:is(.dark *));
 
@@ -26,8 +27,10 @@
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
 
-  --font-display: "Inter", "Helvetica Neue", system-ui, sans-serif;
-  --font-sans: "Inter", "Helvetica Neue", system-ui, sans-serif;
+  --font-display: "Montserrat", system-ui, sans-serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --font-serif: "Montserrat", system-ui, sans-serif;
+  --font-mono: "Montserrat", system-ui, sans-serif;
 }
 
 :root {
