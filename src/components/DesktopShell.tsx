@@ -12,9 +12,7 @@ export function DesktopShell({ children }: { children: React.ReactNode }) {
       {/* Mobile: full-bleed cream + bottom nav */}
       <div className="lg:hidden bg-background min-h-screen relative pb-24">
         {children}
-        <div className="fixed bottom-0 inset-x-0 z-40 p-3 pointer-events-none">
-          <div className="pointer-events-auto"><BottomNav /></div>
-        </div>
+        <BottomNav />
       </div>
 
       {/* Desktop: editorial showcase around a phone-width canvas */}
