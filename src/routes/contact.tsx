@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowRight, Plus, Minus, Check } from "lucide-react";
-import { MobileNav } from "@/components/MobileNav";
 import { Footer } from "@/components/Footer";
 
 export const Route = createFileRoute("/contact")({
@@ -36,7 +35,6 @@ function Contact() {
 
   return (
     <div>
-      <MobileNav />
 
       {/* Hero */}
       <section className="px-6 pt-12 pb-12">
