@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { BottomNav } from "@/components/BottomNav";
 
 const services = [
   "Cinematography", "Event Photography", "Portrait Sessions",
