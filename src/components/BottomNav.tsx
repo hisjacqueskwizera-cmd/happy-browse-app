@@ -3,8 +3,8 @@ import { Camera, ShoppingBag, Mail } from "lucide-react";
 
 const items = [
   { to: "/", label: "Work", Icon: Camera, exact: true },
-  { to: "/store", label: "Store", Icon: ShoppingBag },
-  { to: "/contact", label: "Contact", Icon: Mail },
+  { to: "/store", label: "Store", Icon: ShoppingBag, exact: false },
+  { to: "/contact", label: "Contact", Icon: Mail, exact: false },
 ] as const;
 
 export function BottomNav() {
